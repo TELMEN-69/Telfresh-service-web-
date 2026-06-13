@@ -1,0 +1,429 @@
+/* ============================================
+   NAVBAR STYLING
+   Telfresh - Premium Self-Care Platform
+   ============================================ */
+
+.navbar {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbar-logo-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  outline: none;
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo-btn:hover {
+  transform: scale(1.05);
+}
+
+.navbar-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a2b48;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666666;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  padding: 8px 16px;
+  outline: none;
+  border-radius: 8px;
+}
+
+.nav-link:hover {
+  color: #3eb489;
+  background: rgba(62, 180, 137, 0.05);
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.language-toggle {
+  display: flex;
+  gap: 4px;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.lang-btn {
+  padding: 6px 12px;
+  border: none;
+  background: #f5f5f5;
+  color: #666;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lang-btn.active {
+  background: #3eb489;
+  color: white;
+}
+
+.lang-btn:hover:not(.active) {
+  background: #e0e0e0;
+}
+
+.navbar-login-btn,
+.navbar-signup-btn {
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  background: white;
+  color: #333;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navbar-login-btn:hover {
+  background: #f5f5f5;
+}
+
+.navbar-signup-btn {
+  background: #3eb489;
+  color: white;
+  border-color: #3eb489;
+}
+
+.navbar-signup-btn:hover {
+  background: #2a9b6f;
+}
+
+.navbar-user-greeting {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar-logout-btn {
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  background: white;
+  color: #666;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navbar-logout-btn:hover {
+  background: #ffeaea;
+  color: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #3eb489;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ============================================
+   NAVBAR AUTH BUTTONS
+   ============================================ */
+
+.navbar-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.navbar-login-btn,
+.navbar-signup-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  white-space: nowrap;
+}
+
+.navbar-login-btn {
+  background: none;
+  border: 1.5px solid #e0e0e0;
+  color: #333333;
+}
+
+.navbar-login-btn:hover {
+  border-color: #3eb489;
+  color: #3eb489;
+  background: #f8f9fa;
+}
+
+.navbar-login-btn:focus {
+  outline: 2px solid #3eb489;
+  outline-offset: 2px;
+}
+
+.navbar-signup-btn {
+  background: linear-gradient(135deg, #3eb489, #35a478);
+  color: #ffffff;
+  border: none;
+}
+
+.navbar-signup-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(62, 180, 137, 0.3);
+}
+
+.navbar-signup-btn:active {
+  transform: translateY(0);
+}
+
+.navbar-signup-btn:focus {
+  outline: 2px solid #3eb489;
+  outline-offset: 2px;
+}
+
+/* User Greeting */
+.navbar-user-greeting {
+  font-size: 13px;
+  color: #333333;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Logout Button */
+.navbar-logout-btn {
+  padding: 10px 20px;
+  background: #f0f2f5;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  white-space: nowrap;
+}
+
+.navbar-logout-btn:hover {
+  background: #fff0f0;
+  border-color: #ff4444;
+  color: #ff4444;
+}
+
+.navbar-logout-btn:focus {
+  outline: 2px solid #ff4444;
+  outline-offset: 2px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .navbar-container {
+    padding: 14px 24px;
+    gap: 20px;
+  }
+
+  .navbar-links {
+    gap: 24px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .navbar-logo-text {
+    font-size: 18px;
+  }
+}
+
+/* Mobile (480px - 768px) */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .navbar-links {
+    gap: 16px;
+    flex: unset;
+    justify-content: unset;
+  }
+
+  .nav-link {
+    font-size: 12px;
+    padding: 2px 6px;
+  }
+
+  .navbar-logo-text {
+    font-size: 16px;
+  }
+
+  .navbar-login-btn,
+  .navbar-signup-btn {
+    padding: 9px 16px;
+    font-size: 12px;
+  }
+
+  .navbar-user-greeting {
+    font-size: 12px;
+  }
+}
+
+/* Small Mobile (< 480px) */
+@media (max-width: 480px) {
+  .navbar-container {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .navbar-brand {
+    width: 100%;
+  }
+
+  .navbar-links {
+    width: 100%;
+    order: 3;
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  .nav-link {
+    font-size: 11px;
+    padding: 2px 4px;
+  }
+
+  .navbar-logo-text {
+    font-size: 14px;
+  }
+
+  .navbar-auth {
+    order: 2;
+    gap: 8px;
+  }
+
+  .navbar-login-btn,
+  .navbar-signup-btn {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+  .navbar-user-greeting {
+    font-size: 11px;
+  }
+
+  .navbar-logout-btn {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}
+
+/* Very Small Mobile (< 370px) */
+@media (max-width: 370px) {
+  .navbar-container {
+    padding: 8px 10px;
+  }
+
+  .navbar-logo-text {
+    font-size: 13px;
+  }
+
+  .nav-link {
+    font-size: 10px;
+  }
+
+  .navbar-links {
+    gap: 10px;
+  }
+
+  .navbar-login-btn,
+  .navbar-signup-btn {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+}
+
+/* ============================================
+   ACCESSIBILITY & PRINT
+   ============================================ */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .navbar-logo-btn,
+  .nav-link,
+  .navbar-login-btn,
+  .navbar-signup-btn,
+  .navbar-logout-btn {
+    transition: none;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .navbar {
+    display: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "action": "view_service",
+  "entityType": "service",
+  "entityId": "00000000-0000-0000-0000-000000000001",
+  "metadata": { "source": "runtime-month-filter-test" }
+}

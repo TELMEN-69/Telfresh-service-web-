@@ -1,0 +1,389 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#475569"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 800 36px Inter, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 15px Inter, Arial, sans-serif; fill: #475569; }
+      .bandTitle { font: 800 18px Inter, Arial, sans-serif; fill: #0f172a; }
+      .tableBox { fill: #ffffff; stroke: #334155; stroke-width: 2.2; rx: 16; }
+      .hdrBlue { fill: #dbeafe; stroke: #2563eb; stroke-width: 2.2; rx: 16; }
+      .hdrPurple { fill: #ede9fe; stroke: #7c3aed; stroke-width: 2.2; rx: 16; }
+      .hdrGreen { fill: #dcfce7; stroke: #10b981; stroke-width: 2.2; rx: 16; }
+      .hdrAmber { fill: #fef3c7; stroke: #f59e0b; stroke-width: 2.2; rx: 16; }
+      .hdrSlate { fill: #e2e8f0; stroke: #64748b; stroke-width: 2.2; rx: 16; }
+      .boxTitle { font: 800 17px Inter, Arial, sans-serif; fill: #0f172a; }
+      .field { font: 500 12.5px Inter, Arial, sans-serif; fill: #334155; }
+      .fieldMuted { font: 500 12.5px Inter, Arial, sans-serif; fill: #64748b; }
+      .pk { font-weight: 800; }
+      .fk { font-weight: 700; }
+      .rel { stroke: #475569; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .legendBox { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 16; }
+      .legendText { font: 600 12px Inter, Arial, sans-serif; fill: #334155; }
+      .note { font: 500 12px Inter, Arial, sans-serif; fill: #64748b; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="2400" height="1700"/>
+  <text class="title" x="1200" y="58" text-anchor="middle">Telfresh ERD Diagram</text>
+  <text class="subtitle" x="1200" y="88" text-anchor="middle">Database tables, primary keys, foreign keys, and unique constraints</text>
+
+  <g filter="url(#shadow)">
+    <rect class="legendBox" x="1860" y="110" width="500" height="150"/>
+    <text class="bandTitle" x="1888" y="142">Legend</text>
+    <rect x="1888" y="158" width="18" height="18" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+    <text class="legendText" x="1916" y="172">Identity Access</text>
+    <rect x="2018" y="158" width="18" height="18" rx="4" fill="#ede9fe" stroke="#7c3aed"/>
+    <text class="legendText" x="2046" y="172">Business tables</text>
+    <rect x="2148" y="158" width="18" height="18" rx="4" fill="#dcfce7" stroke="#10b981"/>
+    <text class="legendText" x="2176" y="172">Transactions</text>
+    <rect x="1888" y="190" width="18" height="18" rx="4" fill="#fef3c7" stroke="#f59e0b"/>
+    <text class="legendText" x="1916" y="204">Notifications</text>
+    <rect x="2018" y="190" width="18" height="18" rx="4" fill="#ffe4e6" stroke="#e11d48"/>
+    <text class="legendText" x="2046" y="204">Admin moderation</text>
+    <rect x="2148" y="190" width="18" height="18" rx="4" fill="#e2e8f0" stroke="#64748b"/>
+    <text class="legendText" x="2176" y="204">Analytics utility</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="140" width="2120" height="330" rx="28" fill="#eff6ff" stroke="#bfdbfe"/>
+    <rect x="40" y="490" width="2120" height="500" rx="28" fill="#f5f3ff" stroke="#ddd6fe"/>
+    <rect x="40" y="1010" width="2120" height="350" rx="28" fill="#ecfdf5" stroke="#bbf7d0"/>
+    <rect x="40" y="1380" width="2120" height="170" rx="28" fill="#fff7ed" stroke="#fed7aa"/>
+  </g>
+
+  <text class="bandTitle" x="70" y="160">Core Entities</text>
+  <text class="bandTitle" x="70" y="620">Business and Service Data</text>
+  <text class="bandTitle" x="70" y="1110">Engagement Data</text>
+  <text class="bandTitle" x="70" y="1490">Notifications and Analytics</text>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="70" y="190" width="320" height="220"/>
+    <rect class="hdrBlue" x="70" y="190" width="320" height="44"/>
+    <text class="boxTitle" x="230" y="219" text-anchor="middle">users</text>
+    <text class="field" x="90" y="268"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="90" y="290">email (unique)</text>
+    <text class="field" x="90" y="312">name</text>
+    <text class="fieldMuted" x="90" y="334">phone, avatar, password, role</text>
+    <text class="fieldMuted" x="90" y="356">createdAt, updatedAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="430" y="190" width="320" height="220"/>
+    <rect class="hdrBlue" x="430" y="190" width="320" height="44"/>
+    <text class="boxTitle" x="590" y="219" text-anchor="middle">admin_requests</text>
+    <text class="field" x="450" y="268"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="450" y="290"><tspan class="fk">FK</tspan> userId → users.id</text>
+    <text class="field" x="450" y="312">type, status</text>
+    <text class="fieldMuted" x="450" y="334">message, adminReply</text>
+    <text class="fieldMuted" x="450" y="356">createdAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="790" y="190" width="290" height="220"/>
+    <rect class="hdrBlue" x="790" y="190" width="290" height="44"/>
+    <text class="boxTitle" x="935" y="219" text-anchor="middle">user_interests</text>
+    <text class="field" x="810" y="268"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="810" y="290"><tspan class="fk">FK</tspan> userId → users.id</text>
+    <text class="field" x="810" y="312"><tspan class="fk">FK</tspan> categoryId → categories.id</text>
+    <text class="fieldMuted" x="810" y="334">weight, isPreferred</text>
+    <text class="fieldMuted" x="810" y="356">Unique(userId, categoryId)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1120" y="190" width="320" height="220"/>
+    <rect class="hdrPurple" x="1120" y="190" width="320" height="44"/>
+    <text class="boxTitle" x="1280" y="219" text-anchor="middle">locations</text>
+    <text class="field" x="1140" y="268"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1140" y="290"><tspan class="fk">FK</tspan> ownerId → users.id</text>
+    <text class="field" x="1140" y="312">name, address, city</text>
+    <text class="fieldMuted" x="1140" y="334">latitude, longitude</text>
+    <text class="fieldMuted" x="1140" y="356">googleMapsUrl, createdAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1480" y="190" width="300" height="220"/>
+    <rect class="hdrPurple" x="1480" y="190" width="300" height="44"/>
+    <text class="boxTitle" x="1630" y="219" text-anchor="middle">categories</text>
+    <text class="field" x="1500" y="268"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1500" y="290">name (unique)</text>
+    <text class="field" x="1500" y="312">slug, description</text>
+    <text class="fieldMuted" x="1500" y="334">sortOrder, isActive</text>
+    <text class="fieldMuted" x="1500" y="356">createdAt, updatedAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="70" y="690" width="390" height="300"/>
+    <rect class="hdrPurple" x="70" y="690" width="390" height="44"/>
+    <text class="boxTitle" x="265" y="719" text-anchor="middle">businesses</text>
+    <text class="field" x="90" y="766"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="90" y="788"><tspan class="fk">FK</tspan> ownerId → users.id</text>
+    <text class="field" x="90" y="810">name</text>
+    <text class="fieldMuted" x="90" y="832">description, category, address, city</text>
+    <text class="fieldMuted" x="90" y="854">latitude, longitude, phone</text>
+    <text class="fieldMuted" x="90" y="876">employeesCount, googleMapsUrl</text>
+    <text class="fieldMuted" x="90" y="898"><tspan class="fk">FK</tspan> locationId → locations.id</text>
+    <text class="fieldMuted" x="90" y="920">createdAt, updatedAt</text>
+    <text class="fieldMuted" x="90" y="942">Unique(locationId)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="510" y="640" width="520" height="370"/>
+    <rect class="hdrPurple" x="510" y="640" width="520" height="44"/>
+    <text class="boxTitle" x="770" y="669" text-anchor="middle">services</text>
+    <text class="field" x="530" y="716"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="530" y="738"><tspan class="fk">FK</tspan> categoryId → categories.id</text>
+    <text class="field" x="530" y="760"><tspan class="fk">FK</tspan> locationId → locations.id</text>
+    <text class="field" x="530" y="782"><tspan class="fk">FK</tspan> businessId → businesses.id (nullable)</text>
+    <text class="fieldMuted" x="530" y="804">name, description, price, duration</text>
+    <text class="fieldMuted" x="530" y="826">isApproved, approvedAt, approvedBy</text>
+    <text class="fieldMuted" x="530" y="848">photos, gallery, workingHours</text>
+    <text class="fieldMuted" x="530" y="870">address, phone, city, district</text>
+    <text class="fieldMuted" x="530" y="892">isAvailable, isFeatured, isManualEntry</text>
+    <text class="fieldMuted" x="530" y="914">createdAt, updatedAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1100" y="660" width="310" height="330"/>
+    <rect class="hdrPurple" x="1100" y="660" width="310" height="44"/>
+    <text class="boxTitle" x="1255" y="689" text-anchor="middle">team_members</text>
+    <text class="field" x="1120" y="736"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1120" y="758"><tspan class="fk">FK</tspan> businessId → businesses.id</text>
+    <text class="field" x="1120" y="780">name, email</text>
+    <text class="fieldMuted" x="1120" y="802">phone, role</text>
+    <text class="fieldMuted" x="1120" y="824">permissionRole</text>
+    <text class="fieldMuted" x="1120" y="846">avatar, createdAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1460" y="660" width="330" height="330"/>
+    <rect class="hdrPurple" x="1460" y="660" width="330" height="44"/>
+    <text class="boxTitle" x="1625" y="689" text-anchor="middle">work_shifts</text>
+    <text class="field" x="1480" y="736"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1480" y="758"><tspan class="fk">FK</tspan> teamMemberId → team_members.id</text>
+    <text class="field" x="1480" y="780"><tspan class="fk">FK</tspan> businessId → businesses.id</text>
+    <text class="fieldMuted" x="1480" y="802">dayOfWeek, startTime, endTime</text>
+    <text class="fieldMuted" x="1480" y="824">weekStartDate, totalHours</text>
+    <text class="fieldMuted" x="1480" y="846">createdAt</text>
+    <text class="fieldMuted" x="1480" y="868">Unique(teamMemberId, businessId, weekStartDate, dayOfWeek)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="70" y="1160" width="320" height="220"/>
+    <rect class="hdrGreen" x="70" y="1160" width="320" height="44"/>
+    <text class="boxTitle" x="230" y="1189" text-anchor="middle">bookings</text>
+    <text class="field" x="90" y="1238"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="90" y="1260"><tspan class="fk">FK</tspan> userId → users.id</text>
+    <text class="field" x="90" y="1282"><tspan class="fk">FK</tspan> serviceId → services.id</text>
+    <text class="fieldMuted" x="90" y="1304">bookingDate, status, notes</text>
+    <text class="fieldMuted" x="90" y="1326">createdAt, updatedAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="430" y="1160" width="320" height="220"/>
+    <rect class="hdrGreen" x="430" y="1160" width="320" height="44"/>
+    <text class="boxTitle" x="590" y="1189" text-anchor="middle">reviews</text>
+    <text class="field" x="450" y="1238"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="450" y="1260"><tspan class="fk">FK</tspan> userId → users.id</text>
+    <text class="field" x="450" y="1282"><tspan class="fk">FK</tspan> serviceId → services.id</text>
+    <text class="fieldMuted" x="450" y="1304">rating, comment</text>
+    <text class="fieldMuted" x="450" y="1326">createdAt, updatedAt</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="790" y="1160" width="290" height="220"/>
+    <rect class="hdrGreen" x="790" y="1160" width="290" height="44"/>
+    <text class="boxTitle" x="935" y="1189" text-anchor="middle">favorites</text>
+    <text class="field" x="810" y="1238"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="810" y="1260"><tspan class="fk">FK</tspan> userId → users.id</text>
+    <text class="field" x="810" y="1282"><tspan class="fk">FK</tspan> serviceId → services.id</text>
+    <text class="fieldMuted" x="810" y="1304">createdAt</text>
+    <text class="fieldMuted" x="810" y="1326">Unique(userId, serviceId)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1120" y="1160" width="330" height="220"/>
+    <rect class="hdrGreen" x="1120" y="1160" width="330" height="44"/>
+    <text class="boxTitle" x="1285" y="1189" text-anchor="middle">customer_following</text>
+    <text class="field" x="1140" y="1238"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1140" y="1260"><tspan class="fk">FK</tspan> customerId → users.id</text>
+    <text class="field" x="1140" y="1282"><tspan class="fk">FK</tspan> businessId → businesses.id</text>
+    <text class="fieldMuted" x="1140" y="1304">followedAt</text>
+    <text class="fieldMuted" x="1140" y="1326">Unique(customerId, businessId)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1490" y="1160" width="330" height="220"/>
+    <rect class="hdrSlate" x="1490" y="1160" width="330" height="44"/>
+    <text class="boxTitle" x="1655" y="1189" text-anchor="middle">user_activities</text>
+    <text class="field" x="1510" y="1238"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1510" y="1260"><tspan class="fk">FK</tspan> userId → users.id (nullable)</text>
+    <text class="fieldMuted" x="1510" y="1282">action, entityType, entityId</text>
+    <text class="fieldMuted" x="1510" y="1304">metadata, createdAt</text>
+    <text class="fieldMuted" x="1510" y="1326">Index(userId, action, createdAt)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="70" y="1510" width="360" height="160"/>
+    <rect class="hdrAmber" x="70" y="1510" width="360" height="42"/>
+    <text class="boxTitle" x="250" y="1538" text-anchor="middle">promotions</text>
+    <text class="field" x="90" y="1578"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="90" y="1600"><tspan class="fk">FK</tspan> businessId → businesses.id</text>
+    <text class="fieldMuted" x="90" y="1622">title, description, imageUrl, discountPercent</text>
+    <text class="fieldMuted" x="90" y="1644">validUntil, targetSegments, reachCount, status</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="470" y="1510" width="390" height="160"/>
+    <rect class="hdrAmber" x="470" y="1510" width="390" height="42"/>
+    <text class="boxTitle" x="665" y="1538" text-anchor="middle">promotion_notifications</text>
+    <text class="field" x="490" y="1578"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="490" y="1600"><tspan class="fk">FK</tspan> customerId → users.id</text>
+    <text class="fieldMuted" x="490" y="1622"><tspan class="fk">FK</tspan> businessId → businesses.id</text>
+    <text class="fieldMuted" x="490" y="1644"><tspan class="fk">FK</tspan> promotionId → promotions.id</text>
+    <text class="fieldMuted" x="490" y="1666">type, title, body, imageUrl?, isRead</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="910" y="1510" width="430" height="160"/>
+    <rect class="hdrAmber" x="910" y="1510" width="430" height="42"/>
+    <text class="boxTitle" x="1125" y="1538" text-anchor="middle">service_approval_notifications</text>
+    <text class="field" x="930" y="1578"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="930" y="1600"><tspan class="fk">FK</tspan> customerId → users.id</text>
+    <text class="fieldMuted" x="930" y="1622"><tspan class="fk">FK</tspan> businessId → businesses.id</text>
+    <text class="fieldMuted" x="930" y="1644"><tspan class="fk">FK</tspan> serviceId → services.id</text>
+    <text class="fieldMuted" x="930" y="1666">type, title, body, imageUrl?, isRead</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="tableBox" x="1400" y="1510" width="360" height="160"/>
+    <rect class="hdrSlate" x="1400" y="1510" width="360" height="42"/>
+    <text class="boxTitle" x="1580" y="1538" text-anchor="middle">recommendation_logs</text>
+    <text class="field" x="1420" y="1578"><tspan class="pk">PK</tspan> id</text>
+    <text class="field" x="1420" y="1600"><tspan class="fk">FK</tspan> userId → users.id</text>
+    <text class="fieldMuted" x="1420" y="1622"><tspan class="fk">FK</tspan> serviceId → services.id</text>
+    <text class="fieldMuted" x="1420" y="1644">score, scoreBreakdown, reason</text>
+    <text class="fieldMuted" x="1420" y="1666">algorithmVersion, clicked, createdAt</text>
+  </g>
+
+  <path class="rel" d="M390,300 L430,300"/>
+  <text class="note" x="410" y="292" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M390,310 L790,310"/>
+  <text class="note" x="590" y="302" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M230,410 L230,690"/>
+  <text class="note" x="248" y="560" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M180,410 L180,1160"/>
+  <text class="note" x="198" y="810" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M250,410 L590,1160"/>
+  <text class="note" x="410" y="820" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M330,410 L935,1160"/>
+  <text class="note" x="630" y="800" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M390,360 L1490,1260"/>
+  <text class="note" x="940" y="820" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M350,410 L1285,1160"/>
+  <text class="note" x="830" y="780" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M310,410 L665,1510"/>
+  <text class="note" x="490" y="1080" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M360,410 L1125,1510"/>
+  <text class="note" x="740" y="1080" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M390,350 L1400,1590"/>
+  <text class="note" x="930" y="1020" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M390,270 L1140,270"/>
+  <text class="note" x="765" y="262" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M1630,410 L935,410 L935,400"/>
+  <text class="note" x="1280" y="396" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M1630,410 L1630,640 L770,640"/>
+  <text class="note" x="1215" y="626" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M1280,410 L1280,640 L770,640"/>
+  <text class="note" x="1100" y="600" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M265,990 L265,640 L510,640"/>
+  <text class="note" x="390" y="600" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M460,840 L1100,840"/>
+  <text class="note" x="780" y="830" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M460,870 L1460,870"/>
+  <text class="note" x="960" y="860" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M250,990 L250,1510"/>
+  <text class="note" x="268" y="1250" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M310,990 L665,1510"/>
+  <text class="note" x="490" y="1280" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M390,990 L1125,1510"/>
+  <text class="note" x="760" y="1290" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M430,960 L1120,1210"/>
+  <text class="note" x="790" y="1140" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M770,1010 L250,1160"/>
+  <text class="note" x="510" y="1070" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M860,1010 L590,1160"/>
+  <text class="note" x="725" y="1085" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M930,1010 L935,1160"/>
+  <text class="note" x="945" y="1085" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M980,1010 L1580,1510"/>
+  <text class="note" x="1280" y="1260" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M980,1010 L1125,1510"/>
+  <text class="note" x="1050" y="1280" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M1410,825 L1460,825"/>
+  <text class="note" x="1435" y="815" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M430,1580 L470,1580"/>
+  <text class="note" x="450" y="1570" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M250,1670 L665,1670"/>
+  <text class="note" x="458" y="1660" text-anchor="middle">1:N</text>
+
+  <path class="rel" d="M665,1510 L250,1670"/>
+  <text class="note" x="460" y="1610" text-anchor="middle">N:1</text>
+
+  <path class="rel" d="M1125,1510 L770,1010"/>
+  <text class="note" x="955" y="1280" text-anchor="middle">N:1</text>
+
+  <g filter="url(#shadow)">
+    <rect x="1860" y="640" width="500" height="220" rx="18" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="bandTitle" x="1888" y="674">Unique Constraints and Notes</text>
+    <text class="note" x="1888" y="706">favorites: Unique(userId, serviceId)</text>
+    <text class="note" x="1888" y="730">customer_following: Unique(customerId, businessId)</text>
+    <text class="note" x="1888" y="754">user_interests: Unique(userId, categoryId)</text>
+    <text class="note" x="1888" y="778">promotion_notifications: Unique(customerId, promotionId)</text>
+    <text class="note" x="1888" y="802">service_approval_notifications: Unique(customerId, serviceId)</text>
+    <text class="note" x="1888" y="826">work_shifts: Unique(teamMemberId, businessId, weekStartDate, dayOfWeek)</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1860" y="890" width="500" height="190" rx="18" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="bandTitle" x="1888" y="924">ERD Guidance</text>
+    <text class="note" x="1888" y="956">Use crow's foot notation for 1:N relations.</text>
+    <text class="note" x="1888" y="980">Show junction tables explicitly instead of direct M:N lines.</text>
+    <text class="note" x="1888" y="1004">Use the backend entity schema as source of truth.</text>
+    <text class="note" x="1888" y="1028">Frontend-only fields should not be added here.</text>
+  </g>
+</svg>

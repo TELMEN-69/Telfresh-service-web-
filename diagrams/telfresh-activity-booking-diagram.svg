@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1600" viewBox="0 0 2600 1600">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#475569"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 800 36px Inter, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 15px Inter, Arial, sans-serif; fill: #475569; }
+      .lane { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 18; }
+      .laneHeadBlue { fill: #dbeafe; stroke: #2563eb; stroke-width: 2; rx: 16; }
+      .laneHeadTeal { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2; rx: 16; }
+      .laneHeadPurple { fill: #ede9fe; stroke: #7c3aed; stroke-width: 2; rx: 16; }
+      .laneHeadSlate { fill: #e2e8f0; stroke: #64748b; stroke-width: 2; rx: 16; }
+      .laneTitle { font: 800 16px Inter, Arial, sans-serif; fill: #0f172a; }
+      .laneSub { font: 500 12px Inter, Arial, sans-serif; fill: #64748b; }
+      .action { fill: #ffffff; stroke: #334155; stroke-width: 2.2; rx: 18; }
+      .actionBlue { fill: #ffffff; stroke: #2563eb; stroke-width: 2.2; rx: 18; }
+      .actionTeal { fill: #ffffff; stroke: #0f766e; stroke-width: 2.2; rx: 18; }
+      .actionPurple { fill: #ffffff; stroke: #7c3aed; stroke-width: 2.2; rx: 18; }
+      .actionGreen { fill: #ffffff; stroke: #10b981; stroke-width: 2.2; rx: 18; }
+      .actionAmber { fill: #ffffff; stroke: #f59e0b; stroke-width: 2.2; rx: 18; }
+      .actionRose { fill: #ffffff; stroke: #e11d48; stroke-width: 2.2; rx: 18; }
+      .actionSlate { fill: #ffffff; stroke: #64748b; stroke-width: 2.2; rx: 18; }
+      .actionTitle { font: 800 15px Inter, Arial, sans-serif; fill: #0f172a; }
+      .actionText { font: 500 12px Inter, Arial, sans-serif; fill: #334155; }
+      .decision { fill: #ffffff; stroke: #f59e0b; stroke-width: 2.4; }
+      .decisionText { font: 800 13px Inter, Arial, sans-serif; fill: #0f172a; }
+      .flow { stroke: #475569; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .flowBlue { stroke: #2563eb; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .flowTeal { stroke: #0f766e; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .flowPurple { stroke: #7c3aed; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .flowGreen { stroke: #10b981; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .flowAmber { stroke: #f59e0b; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .flowRose { stroke: #e11d48; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .note { font: 500 12px Inter, Arial, sans-serif; fill: #64748b; }
+      .legendBox { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 16; }
+      .legendText { font: 600 12px Inter, Arial, sans-serif; fill: #334155; }
+      .start { fill: #0f172a; }
+      .endOuter { fill: #ffffff; stroke: #0f172a; stroke-width: 3; }
+      .endInner { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="2600" height="1600"/>
+  <text class="title" x="1300" y="56" text-anchor="middle">Telfresh Activity Diagram</text>
+  <text class="subtitle" x="1300" y="86" text-anchor="middle">Booking process with validation, login check, availability check, and success transition</text>
+
+  <!-- Legend -->
+  <g filter="url(#shadow)">
+    <rect class="legendBox" x="1820" y="110" width="720" height="130"/>
+    <text class="laneTitle" x="1848" y="140">Legend</text>
+    <rect x="1848" y="156" width="18" height="18" rx="4" fill="#2563eb"/>
+    <text class="legendText" x="1876" y="170">Customer / frontend action</text>
+    <rect x="2058" y="156" width="18" height="18" rx="4" fill="#0f766e"/>
+    <text class="legendText" x="2086" y="170">Backend validation</text>
+    <rect x="2240" y="156" width="18" height="18" rx="4" fill="#7c3aed"/>
+    <text class="legendText" x="2268" y="170">Decision / branching</text>
+    <rect x="1848" y="188" width="18" height="18" rx="4" fill="#10b981"/>
+    <text class="legendText" x="1876" y="202">Persistence / success</text>
+    <rect x="2058" y="188" width="18" height="18" rx="4" fill="#f59e0b"/>
+    <text class="legendText" x="2086" y="202">Waiting / precondition</text>
+    <rect x="2240" y="188" width="18" height="18" rx="4" fill="#64748b"/>
+    <text class="legendText" x="2268" y="202">Fallback / navigation</text>
+  </g>
+
+  <!-- Swimlanes -->
+  <g filter="url(#shadow)">
+    <rect class="lane" x="60" y="150" width="2480" height="1320"/>
+    <rect class="lane" x="80" y="260" width="580" height="1140"/>
+    <rect class="lane" x="700" y="260" width="560" height="1140"/>
+    <rect class="lane" x="1300" y="260" width="520" height="1140"/>
+    <rect class="lane" x="1860" y="260" width="620" height="1140"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect class="laneHeadBlue" x="105" y="175" width="490" height="70"/>
+    <text class="laneTitle" x="350" y="203" text-anchor="middle">Customer</text>
+    <text class="laneSub" x="350" y="225" text-anchor="middle">searches service and chooses booking details</text>
+
+    <rect class="laneHeadTeal" x="725" y="175" width="460" height="70"/>
+    <text class="laneTitle" x="955" y="203" text-anchor="middle">Frontend</text>
+    <text class="laneSub" x="955" y="225" text-anchor="middle">BookingPage / route handling / form state</text>
+
+    <rect class="laneHeadPurple" x="1325" y="175" width="420" height="70"/>
+    <text class="laneTitle" x="1535" y="203" text-anchor="middle">Backend</text>
+    <text class="laneSub" x="1535" y="225" text-anchor="middle">Controller / service validation</text>
+
+    <rect class="laneHeadSlate" x="1900" y="175" width="540" height="70"/>
+    <text class="laneTitle" x="2170" y="203" text-anchor="middle">Database / Result</text>
+    <text class="laneSub" x="2170" y="225" text-anchor="middle">persist booking and return success or fallback</text>
+  </g>
+
+  <!-- Start -->
+  <circle class="start" cx="350" cy="310" r="16"/>
+  <text class="note" x="350" y="342" text-anchor="middle">start</text>
+
+  <!-- Actions -->
+  <g filter="url(#shadow)">
+    <rect class="actionBlue" x="170" y="370" width="360" height="66"/>
+    <text class="actionTitle" x="350" y="398" text-anchor="middle">Open service detail page</text>
+    <text class="actionText" x="350" y="417" text-anchor="middle">service selected from list / favorites</text>
+
+    <rect class="actionBlue" x="170" y="490" width="360" height="66"/>
+    <text class="actionTitle" x="350" y="518" text-anchor="middle">Choose booking date</text>
+    <text class="actionText" x="350" y="537" text-anchor="middle">calendar input / min date validation</text>
+
+    <rect class="actionBlue" x="170" y="610" width="360" height="66"/>
+    <text class="actionTitle" x="350" y="638" text-anchor="middle">Choose time slot</text>
+    <text class="actionText" x="350" y="657" text-anchor="middle">available slots filtered by duration</text>
+
+    <rect class="actionBlue" x="170" y="730" width="360" height="66"/>
+    <text class="actionTitle" x="350" y="758" text-anchor="middle">Enter details</text>
+    <text class="actionText" x="350" y="777" text-anchor="middle">name, email, phone, notes</text>
+
+    <rect class="actionTeal" x="790" y="430" width="370" height="70"/>
+    <text class="actionTitle" x="975" y="459" text-anchor="middle">Validate required fields</text>
+    <text class="actionText" x="975" y="479" text-anchor="middle">service, date, time, customer info</text>
+
+    <rect class="actionAmber" x="790" y="540" width="370" height="70"/>
+    <text class="actionTitle" x="975" y="569" text-anchor="middle">Check authentication</text>
+    <text class="actionText" x="975" y="589" text-anchor="middle">redirect to login if not signed in</text>
+
+    <rect class="actionTeal" x="790" y="650" width="370" height="70"/>
+    <text class="actionTitle" x="975" y="679" text-anchor="middle">Submit booking request</text>
+    <text class="actionText" x="975" y="699" text-anchor="middle">POST /api/bookings</text>
+
+    <rect class="actionPurple" x="1370" y="430" width="420" height="72"/>
+    <text class="actionTitle" x="1580" y="460" text-anchor="middle">Validate payload and slot availability</text>
+    <text class="actionText" x="1580" y="480" text-anchor="middle">business rules + no overlapping booking</text>
+
+    <rect class="actionPurple" x="1370" y="560" width="420" height="72"/>
+    <text class="actionTitle" x="1580" y="590" text-anchor="middle">Create booking row</text>
+    <text class="actionText" x="1580" y="610" text-anchor="middle">save bookingDate, status = pending</text>
+
+    <rect class="actionGreen" x="1370" y="690" width="420" height="72"/>
+    <text class="actionTitle" x="1580" y="720" text-anchor="middle">Return confirmation response</text>
+    <text class="actionText" x="1580" y="740" text-anchor="middle">booking object + success flag</text>
+
+    <rect class="actionSlate" x="1940" y="430" width="460" height="74"/>
+    <text class="actionTitle" x="2170" y="460" text-anchor="middle">Dispatch refresh event</text>
+    <text class="actionText" x="2170" y="480" text-anchor="middle">telfresh_bookings_updated</text>
+
+    <rect class="actionSlate" x="1940" y="560" width="460" height="74"/>
+    <text class="actionTitle" x="2170" y="590" text-anchor="middle">Bookings page reloads latest data</text>
+    <text class="actionText" x="2170" y="610" text-anchor="middle">update visible booking list</text>
+
+    <rect class="actionGreen" x="1940" y="690" width="460" height="74"/>
+    <text class="actionTitle" x="2170" y="720" text-anchor="middle">Navigate to success page</text>
+    <text class="actionText" x="2170" y="740" text-anchor="middle">redirect to /bookings with success state</text>
+  </g>
+
+  <!-- Decision diamonds -->
+  <g filter="url(#shadow)">
+    <polygon class="decision" points="975,820 1035,880 975,940 915,880"/>
+    <text class="decisionText" x="975" y="876" text-anchor="middle">Logged in?</text>
+
+    <polygon class="decision" points="975,980 1035,1040 975,1100 915,1040"/>
+    <text class="decisionText" x="975" y="1036" text-anchor="middle">Slot valid?</text>
+  </g>
+
+  <!-- End nodes -->
+  <g filter="url(#shadow)">
+    <circle class="endOuter" cx="2170" cy="1040" r="18"/>
+    <circle class="endInner" cx="2170" cy="1040" r="9"/>
+    <text class="note" x="2170" y="1072" text-anchor="middle">end</text>
+  </g>
+
+  <!-- Flow arrows -->
+  <path class="flowBlue" d="M350,326 L350,370"/>
+  <path class="flowBlue" d="M350,436 L350,490"/>
+  <path class="flowBlue" d="M350,556 L350,610"/>
+  <path class="flowBlue" d="M350,676 L350,730"/>
+  <path class="flowTeal" d="M530,763 L790,763"/>
+  <path class="flowTeal" d="M975,500 L975,540"/>
+  <path class="flowAmber" d="M975,610 L975,650"/>
+  <path class="flowPurple" d="M1160,685 L1370,685"/>
+  <path class="flowPurple" d="M1580,502 L1580,560"/>
+  <path class="flowGreen" d="M1580,632 L1580,690"/>
+  <path class="flowSlate" d="M1790,726 L1940,726"/>
+  <path class="flowSlate" d="M2170,504 L2170,560"/>
+  <path class="flowGreen" d="M2170,634 L2170,690"/>
+
+  <!-- Decision flows -->
+  <path class="flowPurple" d="M975,810 L975,880"/>
+  <path class="flowPurple" d="M975,940 L975,980"/>
+  <path class="flowGreen" d="M1035,880 L1180,880 L1180,800 L1940,800"/>
+  <path class="flowRose" d="M915,880 L760,880 L760,1260 L210,1260"/>
+  <path class="flowAmber" d="M975,1100 L975,1180"/>
+  <path class="flowRose" d="M915,1040 L820,1040 L820,1330 L210,1330"/>
+  <path class="flowGreen" d="M1035,1040 L1180,1040 L1180,1040 L1940,1040"/>
+
+  <!-- Branch labels -->
+  <text class="note" x="1080" y="872">Yes</text>
+  <text class="note" x="845" y="872">No → login</text>
+  <text class="note" x="1078" y="1032">Yes</text>
+  <text class="note" x="850" y="1032">No → retry</text>
+
+  <!-- Explicit alternative lane items -->
+  <g filter="url(#shadow)">
+    <rect class="actionRose" x="120" y="1260" width="360" height="74"/>
+    <text class="actionTitle" x="300" y="1290" text-anchor="middle">Redirect to login page</text>
+    <text class="actionText" x="300" y="1310" text-anchor="middle">user must authenticate before booking</text>
+
+    <rect class="actionRose" x="520" y="1260" width="360" height="74"/>
+    <text class="actionTitle" x="700" y="1290" text-anchor="middle">Show retry / validation message</text>
+    <text class="actionText" x="700" y="1310" text-anchor="middle">slot unavailable or invalid</text>
+  </g>
+
+  <!-- Finish to end -->
+  <path class="flowGreen" d="M2400,726 L2440,726 L2440,1040 L2188,1040"/>
+
+  <!-- Notes -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="1440" width="2460" height="100" rx="18" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="laneTitle" x="100" y="1474">How to use this activity diagram</text>
+    <text class="note" x="100" y="1500">This is the booking process diagram. It can be reused as a template for other activity diagrams in draw.io by swapping the lane titles and action nodes.</text>
+    <text class="note" x="100" y="1522">If needed, I can generate additional activity diagrams for service creation, admin approval, promotion delivery, or recommendation flow in the same style.</text>
+  </g>
+</svg>

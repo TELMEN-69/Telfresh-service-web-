@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1700" viewBox="0 0 2600 1700">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#475569"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 800 36px Inter, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 15px Inter, Arial, sans-serif; fill: #475569; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 24; }
+      .panelTitle { font: 800 20px Inter, Arial, sans-serif; fill: #0f172a; }
+      .panelSub { font: 500 12px Inter, Arial, sans-serif; fill: #64748b; }
+      .state { fill: #ffffff; stroke: #334155; stroke-width: 2.2; rx: 18; }
+      .stateBlue { fill: #ffffff; stroke: #2563eb; stroke-width: 2.2; rx: 18; }
+      .stateGreen { fill: #ffffff; stroke: #10b981; stroke-width: 2.2; rx: 18; }
+      .stateAmber { fill: #ffffff; stroke: #f59e0b; stroke-width: 2.2; rx: 18; }
+      .stateRose { fill: #ffffff; stroke: #e11d48; stroke-width: 2.2; rx: 18; }
+      .statePurple { fill: #ffffff; stroke: #7c3aed; stroke-width: 2.2; rx: 18; }
+      .stateSlate { fill: #ffffff; stroke: #64748b; stroke-width: 2.2; rx: 18; }
+      .nodeTitle { font: 800 17px Inter, Arial, sans-serif; fill: #0f172a; }
+      .nodeText { font: 500 12px Inter, Arial, sans-serif; fill: #334155; }
+      .nodeSmall { font: 500 11px Inter, Arial, sans-serif; fill: #64748b; }
+      .arrow { stroke: #475569; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .arrowGreen { stroke: #10b981; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .arrowAmber { stroke: #f59e0b; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .arrowPurple { stroke: #7c3aed; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .arrowRose { stroke: #e11d48; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .arrowBlue { stroke: #2563eb; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .note { font: 500 12px Inter, Arial, sans-serif; fill: #64748b; }
+      .legendBox { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 16; }
+      .legendText { font: 600 12px Inter, Arial, sans-serif; fill: #334155; }
+      .start { fill: #0f172a; }
+      .end { fill: #ffffff; stroke: #0f172a; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="2600" height="1700"/>
+  <text class="title" x="1300" y="58" text-anchor="middle">Telfresh State Diagrams</text>
+  <text class="subtitle" x="1300" y="88" text-anchor="middle">Service, booking, admin request, promotion, notification, and team member lifecycles</text>
+
+  <!-- Legend -->
+  <g filter="url(#shadow)">
+    <rect class="legendBox" x="1820" y="110" width="700" height="132"/>
+    <text class="panelTitle" x="1848" y="142">Legend</text>
+    <rect x="1848" y="158" width="18" height="18" rx="4" fill="#2563eb" stroke="#2563eb"/>
+    <text class="legendText" x="1876" y="172">Service / setup states</text>
+    <rect x="2010" y="158" width="18" height="18" rx="4" fill="#10b981" stroke="#10b981"/>
+    <text class="legendText" x="2038" y="172">Positive / active states</text>
+    <rect x="2190" y="158" width="18" height="18" rx="4" fill="#f59e0b" stroke="#f59e0b"/>
+    <text class="legendText" x="2218" y="172">Pending / waiting states</text>
+    <rect x="1848" y="190" width="18" height="18" rx="4" fill="#e11d48" stroke="#e11d48"/>
+    <text class="legendText" x="1876" y="204">Rejected / cancelled states</text>
+    <rect x="2010" y="190" width="18" height="18" rx="4" fill="#64748b" stroke="#64748b"/>
+    <text class="legendText" x="2038" y="204">Inactive / read / archived</text>
+  </g>
+
+  <!-- Panels -->
+  <g filter="url(#shadow)">
+    <rect class="panel" x="60" y="150" width="780" height="470"/>
+    <rect class="panel" x="910" y="150" width="760" height="470"/>
+    <rect class="panel" x="1700" y="150" width="840" height="470"/>
+    <rect class="panel" x="60" y="660" width="1200" height="470"/>
+    <rect class="panel" x="1290" y="660" width="1250" height="470"/>
+    <rect class="panel" x="60" y="1160" width="2480" height="440"/>
+  </g>
+
+  <text class="panelTitle" x="90" y="186">1. Service lifecycle</text>
+  <text class="panelSub" x="90" y="208">backend approval flow for newly created services</text>
+
+  <text class="panelTitle" x="940" y="186">2. Booking lifecycle</text>
+  <text class="panelSub" x="940" y="208">customer booking status changes</text>
+
+  <text class="panelTitle" x="1730" y="186">3. Admin request lifecycle</text>
+  <text class="panelSub" x="1730" y="208">user-request approval / rejection flow</text>
+
+  <text class="panelTitle" x="90" y="696">4. Promotion lifecycle</text>
+  <text class="panelSub" x="90" y="718">business promotion publishing and expiration</text>
+
+  <text class="panelTitle" x="1320" y="696">5. Notification lifecycle</text>
+  <text class="panelSub" x="1320" y="718">promotion and service approval notifications</text>
+
+  <text class="panelTitle" x="90" y="1196">6. TeamMember lifecycle</text>
+  <text class="panelSub" x="90" y="1218">staff availability / leave management</text>
+
+  <!-- 1) Service lifecycle -->
+  <g filter="url(#shadow)">
+    <circle class="start" cx="150" cy="290" r="14"/>
+    <text class="nodeSmall" x="150" y="325" text-anchor="middle">start</text>
+
+    <rect class="stateBlue" x="210" y="260" width="180" height="62"/>
+    <text class="nodeTitle" x="300" y="286" text-anchor="middle">Draft / Created</text>
+    <text class="nodeText" x="300" y="305" text-anchor="middle">service submitted</text>
+
+    <rect class="stateAmber" x="450" y="260" width="200" height="62"/>
+    <text class="nodeTitle" x="550" y="286" text-anchor="middle">Pending Approval</text>
+    <text class="nodeText" x="550" y="305" text-anchor="middle">await admin review</text>
+
+    <rect class="stateGreen" x="210" y="390" width="180" height="62"/>
+    <text class="nodeTitle" x="300" y="416" text-anchor="middle">Approved</text>
+    <text class="nodeText" x="300" y="435" text-anchor="middle">visible in list</text>
+
+    <rect class="stateGreen" x="450" y="390" width="200" height="62"/>
+    <text class="nodeTitle" x="550" y="416" text-anchor="middle">Active</text>
+    <text class="nodeText" x="550" y="435" text-anchor="middle">bookable / usable</text>
+
+    <rect class="stateSlate" x="210" y="510" width="180" height="62"/>
+    <text class="nodeTitle" x="300" y="536" text-anchor="middle">Inactive</text>
+    <text class="nodeText" x="300" y="555" text-anchor="middle">temporarily hidden</text>
+
+    <rect class="stateRose" x="450" y="510" width="200" height="62"/>
+    <text class="nodeTitle" x="550" y="536" text-anchor="middle">Rejected</text>
+    <text class="nodeText" x="550" y="555" text-anchor="middle">needs correction</text>
+
+    <circle class="end" cx="720" cy="540" r="14"/>
+    <circle cx="720" cy="540" r="8" fill="#0f172a"/>
+
+    <path class="arrow" d="M164,290 L210,291"/>
+    <path class="arrowAmber" d="M390,291 L450,291"/>
+    <path class="arrowGreen" d="M560,322 L560,390"/>
+    <path class="arrowGreen" d="M390,421 L450,421"/>
+    <path class="arrow" d="M300,452 L300,510"/>
+    <path class="arrowRose" d="M650,421 L700,421 L700,540"/>
+    <path class="arrow" d="M390,541 L430,541"/>
+    <text class="note" x="610" y="260" text-anchor="middle">approve</text>
+    <text class="note" x="620" y="470" text-anchor="middle">reject / disable</text>
+    <text class="note" x="710" y="515" text-anchor="middle">end</text>
+  </g>
+
+  <!-- 2) Booking lifecycle -->
+  <g filter="url(#shadow)">
+    <circle class="start" cx="980" cy="290" r="14"/>
+    <rect class="stateAmber" x="1040" y="260" width="170" height="62"/>
+    <text class="nodeTitle" x="1125" y="286" text-anchor="middle">Pending</text>
+    <text class="nodeText" x="1125" y="305" text-anchor="middle">new booking</text>
+
+    <rect class="stateGreen" x="1270" y="260" width="180" height="62"/>
+    <text class="nodeTitle" x="1360" y="286" text-anchor="middle">Confirmed</text>
+    <text class="nodeText" x="1360" y="305" text-anchor="middle">slot reserved</text>
+
+    <rect class="stateSlate" x="1040" y="390" width="170" height="62"/>
+    <text class="nodeTitle" x="1125" y="416" text-anchor="middle">Completed</text>
+    <text class="nodeText" x="1125" y="435" text-anchor="middle">service done</text>
+
+    <rect class="stateRose" x="1270" y="390" width="180" height="62"/>
+    <text class="nodeTitle" x="1360" y="416" text-anchor="middle">Cancelled</text>
+    <text class="nodeText" x="1360" y="435" text-anchor="middle">user / admin stop</text>
+
+    <circle class="end" cx="1560" cy="390" r="14"/>
+    <circle cx="1560" cy="390" r="8" fill="#0f172a"/>
+
+    <path class="arrowAmber" d="M994,290 L1040,291"/>
+    <path class="arrowGreen" d="M1210,291 L1270,291"/>
+    <path class="arrow" d="M1360,322 L1360,390"/>
+    <path class="arrowRose" d="M1450,291 L1530,291 L1530,390"/>
+    <path class="arrow" d="M1210,421 L1560,421"/>
+    <text class="note" x="1460" y="258" text-anchor="middle">confirm</text>
+    <text class="note" x="1450" y="356" text-anchor="middle">cancel</text>
+    <text class="note" x="1540" y="374" text-anchor="middle">end</text>
+  </g>
+
+  <!-- 3) Admin request lifecycle -->
+  <g filter="url(#shadow)">
+    <circle class="start" cx="1790" cy="290" r="14"/>
+    <rect class="stateAmber" x="1850" y="260" width="170" height="62"/>
+    <text class="nodeTitle" x="1935" y="286" text-anchor="middle">Pending</text>
+    <text class="nodeText" x="1935" y="305" text-anchor="middle">submitted by user</text>
+
+    <rect class="stateGreen" x="2080" y="260" width="170" height="62"/>
+    <text class="nodeTitle" x="2165" y="286" text-anchor="middle">Approved</text>
+    <text class="nodeText" x="2165" y="305" text-anchor="middle">admin accepted</text>
+
+    <rect class="stateRose" x="1850" y="390" width="170" height="62"/>
+    <text class="nodeTitle" x="1935" y="416" text-anchor="middle">Rejected</text>
+    <text class="nodeText" x="1935" y="435" text-anchor="middle">admin declined</text>
+
+    <circle class="end" cx="2320" cy="390" r="14"/>
+    <circle cx="2320" cy="390" r="8" fill="#0f172a"/>
+
+    <path class="arrowAmber" d="M1804,290 L1850,291"/>
+    <path class="arrowGreen" d="M2020,291 L2080,291"/>
+    <path class="arrowRose" d="M1935,322 L1935,390"/>
+    <path class="arrow" d="M2250,291 L2290,291 L2290,390"/>
+    <text class="note" x="2018" y="256" text-anchor="middle">approve</text>
+    <text class="note" x="2020" y="356" text-anchor="middle">reject</text>
+    <text class="note" x="2305" y="374" text-anchor="middle">end</text>
+  </g>
+
+  <!-- 4) Promotion lifecycle -->
+  <g filter="url(#shadow)">
+    <circle class="start" cx="150" cy="800" r="14"/>
+    <rect class="stateSlate" x="210" y="770" width="150" height="62"/>
+    <text class="nodeTitle" x="285" y="796" text-anchor="middle">Draft</text>
+    <text class="nodeText" x="285" y="815" text-anchor="middle">saved locally</text>
+
+    <rect class="stateGreen" x="410" y="770" width="150" height="62"/>
+    <text class="nodeTitle" x="485" y="796" text-anchor="middle">Active</text>
+    <text class="nodeText" x="485" y="815" text-anchor="middle">published</text>
+
+    <rect class="stateAmber" x="610" y="770" width="150" height="62"/>
+    <text class="nodeTitle" x="685" y="796" text-anchor="middle">Paused</text>
+    <text class="nodeText" x="685" y="815" text-anchor="middle">temporarily stopped</text>
+
+    <rect class="stateRose" x="810" y="770" width="150" height="62"/>
+    <text class="nodeTitle" x="885" y="796" text-anchor="middle">Expired</text>
+    <text class="nodeText" x="885" y="815" text-anchor="middle">validUntil passed</text>
+
+    <path class="arrow" d="M164,800 L210,801"/>
+    <path class="arrowGreen" d="M360,801 L410,801"/>
+    <path class="arrowAmber" d="M560,801 L610,801"/>
+    <path class="arrowRose" d="M760,801 L810,801"/>
+
+    <path class="arrowPurple" d="M485,832 L485,875 L310,875"/>
+    <text class="note" x="395" y="866" text-anchor="middle">pause</text>
+
+    <path class="arrow" d="M285,875 L285,930"/>
+    <text class="note" x="295" y="905">edit / resubmit</text>
+
+    <circle class="end" cx="1015" cy="801" r="14"/>
+    <circle cx="1015" cy="801" r="8" fill="#0f172a"/>
+    <path class="arrow" d="M960,801 L1001,801"/>
+  </g>
+
+  <!-- 5) Notification lifecycle -->
+  <g filter="url(#shadow)">
+    <circle class="start" cx="1380" cy="800" r="14"/>
+    <rect class="stateAmber" x="1440" y="770" width="180" height="62"/>
+    <text class="nodeTitle" x="1530" y="796" text-anchor="middle">Unread</text>
+    <text class="nodeText" x="1530" y="815" text-anchor="middle">new notification</text>
+
+    <rect class="stateSlate" x="1680" y="770" width="180" height="62"/>
+    <text class="nodeTitle" x="1770" y="796" text-anchor="middle">Read</text>
+    <text class="nodeText" x="1770" y="815" text-anchor="middle">marked as seen</text>
+
+    <path class="arrowAmber" d="M1394,800 L1440,801"/>
+    <path class="arrow" d="M1620,801 L1680,801"/>
+    <circle class="end" cx="1940" cy="801" r="14"/>
+    <circle cx="1940" cy="801" r="8" fill="#0f172a"/>
+    <path class="arrow" d="M1860,801 L1926,801"/>
+
+    <text class="note" x="1650" y="760" text-anchor="middle">open / mark as read</text>
+  </g>
+
+  <!-- 6) Team member lifecycle -->
+  <g filter="url(#shadow)">
+    <circle class="start" cx="150" cy="1290" r="14"/>
+    <rect class="stateGreen" x="210" y="1260" width="150" height="62"/>
+    <text class="nodeTitle" x="285" y="1286" text-anchor="middle">Active</text>
+    <text class="nodeText" x="285" y="1305" text-anchor="middle">working now</text>
+
+    <rect class="stateAmber" x="410" y="1260" width="170" height="62"/>
+    <text class="nodeTitle" x="495" y="1286" text-anchor="middle">On Leave</text>
+    <text class="nodeText" x="495" y="1305" text-anchor="middle">temporarily away</text>
+
+    <rect class="stateSlate" x="630" y="1260" width="150" height="62"/>
+    <text class="nodeTitle" x="705" y="1286" text-anchor="middle">Inactive</text>
+    <text class="nodeText" x="705" y="1305" text-anchor="middle">not available</text>
+
+    <path class="arrowGreen" d="M164,1290 L210,1291"/>
+    <path class="arrowAmber" d="M360,1291 L410,1291"/>
+    <path class="arrow" d="M580,1291 L630,1291"/>
+
+    <path class="arrow" d="M495,1322 L495,1370"/>
+    <path class="arrow" d="M705,1322 L705,1370"/>
+    <circle class="end" cx="910" cy="1291" r="14"/>
+    <circle cx="910" cy="1291" r="8" fill="#0f172a"/>
+    <path class="arrow" d="M780,1291 L896,1291"/>
+
+    <text class="note" x="500" y="1248" text-anchor="middle">leave / return</text>
+    <text class="note" x="900" y="1275" text-anchor="middle">end</text>
+  </g>
+
+  <!-- Bottom notes -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="1630" width="2480" height="44" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="note" x="90" y="1658">Use this image as the state lifecycle reference in draw.io. If you want, the next diagram can be a polished activity diagram in the same style.</text>
+  </g>
+</svg>

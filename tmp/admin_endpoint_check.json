@@ -1,0 +1,38 @@
+[
+    {
+        "url":  "http://localhost:3002/api/admin/dashboard",
+        "success":  true,
+        "message":  "Dashboard data retrieved successfully",
+        "keys":  "cards,userActivityByAction,servicePlaceRatings,advertisementViews,bookingTrends,topCategories"
+    },
+    {
+        "url":  "http://localhost:3002/api/admin/settings",
+        "success":  true,
+        "message":  "Found 4 settings",
+        "keys":  "settings"
+    },
+    {
+        "url":  "http://localhost:3002/api/admin/reports",
+        "success":  true,
+        "message":  "Reports data retrieved successfully",
+        "keys":  "cards,userActivityByAction,servicePlaceRatings,advertisementViews,bookingTrends,topCategories"
+    },
+    {
+        "url":  "http://localhost:3002/api/analytics/dashboard",
+        "success":  true,
+        "message":  null,
+        "keys":  "totalUsers,totalBookings,revenue,activeBusinesses"
+    },
+    {
+        "url":  "http://localhost:3002/api/analytics/bookings?days=365",
+        "success":  true,
+        "message":  null,
+        "keys":  "Count,Length,LongLength,Rank,SyncRoot,IsReadOnly,IsFixedSize,IsSynchronized"
+    },
+    {
+        "url":  "http://localhost:3002/api/admin/analytics",
+        "success":  false,
+        "status":  404,
+        "error":  "{\"success\":false,\"message\":\"Route GET /api/admin/analytics not found\"}"
+    }
+]

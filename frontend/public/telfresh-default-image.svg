@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Telfresh fallback image">
+  <rect width="800" height="600" rx="40" fill="#0b1020"/>
+  <rect x="28" y="28" width="744" height="544" rx="34" fill="#0f172a" stroke="#2dd4bf" stroke-width="4"/>
+  <circle cx="400" cy="220" r="92" fill="#111827" stroke="#2dd4bf" stroke-width="8"/>
+  <path d="M336 232c28-46 104-46 128 0" fill="none" stroke="#e5e7eb" stroke-width="10" stroke-linecap="round"/>
+  <path d="M364 252h72" stroke="#e5e7eb" stroke-width="10" stroke-linecap="round"/>
+  <path d="M400 154v44" stroke="#2dd4bf" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="110" r="10" fill="#2dd4bf"/>
+  <rect x="178" y="372" width="444" height="18" rx="9" fill="#2dd4bf"/>
+  <rect x="218" y="412" width="364" height="10" rx="5" fill="#334155"/>
+  <rect x="248" y="440" width="304" height="10" rx="5" fill="#334155"/>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#f8fafc">TELFRESH</text>
+  <text x="400" y="534" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing="4" fill="#94a3b8">DEFAULT IMAGE</text>
+</svg>

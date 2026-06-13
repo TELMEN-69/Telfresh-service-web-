@@ -1,0 +1,47 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle (optional) -->
+  <defs>
+    <style>
+      .logo-gradient { fill: url(#deepPurpleToBlue); }
+      .lightning-fill { fill: #00D9FF; }
+      .pin-fill { fill: #5D3A7A; }
+      .accent-fill { fill: #00D9FF; }
+    </style>
+    <linearGradient id="deepPurpleToBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5D3A7A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E1A47;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Location Pin Base (target shape) -->
+  <g id="pin">
+    <!-- Outer circle ring -->
+    <circle cx="100" cy="85" r="50" class="pin-fill" opacity="0.15" />
+    
+    <!-- Middle circle ring -->
+    <circle cx="100" cy="85" r="35" class="pin-fill" opacity="0.25" />
+    
+    <!-- Pin shape - top circle -->
+    <circle cx="100" cy="85" r="20" class="pin-fill" />
+    
+    <!-- Pin shape - bottom point -->
+    <path d="M 85 95 L 100 125 L 115 95 Q 100 105 85 95" class="pin-fill" />
+  </g>
+
+  <!-- Lightning Bolt (integrated with pin) -->
+  <g id="lightning">
+    <!-- Outer lightning bolt outline -->
+    <path d="M 100 65 L 110 90 L 105 90 L 115 125 L 85 95 L 90 95 Z" 
+          class="accent-fill" 
+          stroke="none" />
+    
+    <!-- Inner lightning bolt highlight -->
+    <path d="M 100 70 L 107 87 L 103 87 L 112 115 L 90 98 L 94 98 Z" 
+          class="lightning-fill" 
+          opacity="0.9"
+          stroke="none" />
+  </g>
+
+  <!-- Center dot/core -->
+  <circle cx="100" cy="85" r="8" class="accent-fill" />
+</svg>

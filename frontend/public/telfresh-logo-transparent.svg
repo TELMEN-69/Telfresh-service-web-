@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Telfresh logo transparent">
+  <defs>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.18  0 0 0 0 0.92  0 0 0 0 0.88  0 0 0 1 0" result="cyanBlur" />
+      <feMerge>
+        <feMergeNode in="cyanBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="frameGradient" x1="160" y1="160" x2="864" y2="864" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#63F3EA" />
+      <stop offset="100%" stop-color="#1FC7C5" />
+    </linearGradient>
+
+    <linearGradient id="ringGradient" x1="372" y1="310" x2="652" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8BFFFB" />
+      <stop offset="48%" stop-color="#2ED9D0" />
+      <stop offset="100%" stop-color="#158C95" />
+    </linearGradient>
+
+    <linearGradient id="tGradient" x1="396" y1="370" x2="628" y2="654" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8FFFE" />
+      <stop offset="100%" stop-color="#58F0E8" />
+    </linearGradient>
+
+    <style>
+      .stroke-line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="88" y="88" width="848" height="848" rx="176" fill="none" stroke="url(#frameGradient)" stroke-width="26" filter="url(#glow)" />
+  <rect x="112" y="112" width="800" height="800" rx="150" fill="none" stroke="#0D2433" stroke-opacity="0.34" stroke-width="8" />
+
+  <circle cx="512" cy="438" r="146" fill="none" stroke="url(#ringGradient)" stroke-width="16" filter="url(#glow)" />
+  <circle cx="512" cy="438" r="120" fill="none" stroke="#7AF8F5" stroke-opacity="0.20" stroke-width="4" />
+
+  <path d="M512 262 v-44" class="stroke-line" stroke="#67F7EF" stroke-width="16" filter="url(#glow)" />
+  <circle cx="512" cy="200" r="22" fill="none" stroke="#67F7EF" stroke-width="14" filter="url(#glow)" />
+  <circle cx="512" cy="200" r="8" fill="#D8FFFE" />
+
+  <path d="M512 370
+           c-28 0-52 7-72 21
+           v176
+           c0 10 8 18 18 18
+           h18
+           c10 0 18-8 18-18
+           v-72
+           h56
+           c14 0 26-11 26-25
+           v-25
+           c0-14-12-25-26-25
+           h-56
+           v-30
+           c0-8 6-15 14-17
+           c7-2 17-3 30-3
+           c16 0 31 2 45 7
+           c5 2 11 1 15-3
+           l16-16
+           c6-6 5-17-3-22
+           c-29-19-59-28-89-28z"
+        fill="url(#tGradient)" filter="url(#glow)" />
+
+  <path d="M404 609
+           C440 622, 472 628, 512 628
+           C552 628, 584 622, 620 609"
+        class="stroke-line"
+        stroke="#67F7EF"
+        stroke-width="10"
+        opacity="0.70"
+        filter="url(#glow)" />
+
+  <path d="M406 620
+           C445 640, 475 649, 512 649
+           C549 649, 579 640, 618 620"
+        class="stroke-line"
+        stroke="#0B2A34"
+        stroke-opacity="0.25"
+        stroke-width="5" />
+
+  <text x="512" y="804"
+        text-anchor="middle"
+        font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+        font-size="96"
+        font-weight="800"
+        letter-spacing="-2.5"
+        fill="#EAFEFE">Telfresh</text>
+
+  <text x="512" y="804"
+        text-anchor="middle"
+        font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+        font-size="96"
+        font-weight="800"
+        letter-spacing="-2.5"
+        fill="none"
+        stroke="#0A1D2B"
+        stroke-opacity="0.18"
+        stroke-width="4">Telfresh</text>
+
+  <path d="M332 790 H692" stroke="#67F7EF" stroke-opacity="0.16" stroke-width="6" stroke-linecap="round" />
+</svg>

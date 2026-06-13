@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#334155"/>
+    </marker>
+    <marker id="darrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8b5cf6"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 34px Inter, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 500 15px Inter, Arial, sans-serif; fill: #475569; }
+      .section { font: 700 18px Inter, Arial, sans-serif; fill: #0f172a; }
+      .actorText { font: 700 18px Inter, Arial, sans-serif; fill: #0f172a; }
+      .label { font: 600 14px Inter, Arial, sans-serif; fill: #0f172a; }
+      .tiny { font: 500 12px Inter, Arial, sans-serif; fill: #475569; }
+      .systemBox { fill: #eff6ff; stroke: #1d4ed8; stroke-width: 3; rx: 30; }
+      .groupAuth { fill: #dbeafe; stroke: #2563eb; stroke-width: 2.5; rx: 24; }
+      .groupDiscovery { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2.5; rx: 24; }
+      .groupEngagement { fill: #dcfce7; stroke: #10b981; stroke-width: 2.5; rx: 24; }
+      .groupBooking { fill: #fef3c7; stroke: #f59e0b; stroke-width: 2.5; rx: 24; }
+      .groupBusiness { fill: #ede9fe; stroke: #7c3aed; stroke-width: 2.5; rx: 24; }
+      .groupAdmin { fill: #ffe4e6; stroke: #e11d48; stroke-width: 2.5; rx: 24; }
+      .groupSystem { fill: #ecfccb; stroke: #16a34a; stroke-width: 2.5; rx: 24; }
+      .usecase { fill: #ffffff; stroke: #334155; stroke-width: 2; }
+      .usecaseBlue { fill: #ffffff; stroke: #2563eb; stroke-width: 2; }
+      .usecaseTeal { fill: #ffffff; stroke: #0f766e; stroke-width: 2; }
+      .usecaseGreen { fill: #ffffff; stroke: #10b981; stroke-width: 2; }
+      .usecaseAmber { fill: #ffffff; stroke: #f59e0b; stroke-width: 2; }
+      .usecasePurple { fill: #ffffff; stroke: #7c3aed; stroke-width: 2; }
+      .usecaseRose { fill: #ffffff; stroke: #e11d48; stroke-width: 2; }
+      .usecaseSystem { fill: #ffffff; stroke: #16a34a; stroke-width: 2; }
+      .actorStroke { stroke: #0f172a; stroke-width: 4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .actorThin { stroke: #0f172a; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .line { stroke: #334155; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .linePurple { stroke: #7c3aed; stroke-width: 2.2; fill: none; marker-end: url(#darrow); stroke-dasharray: 7 6; }
+      .lineGreen { stroke: #10b981; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .legendBox { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 18; }
+      .sysBoundaryTitle { font: 800 20px Inter, Arial, sans-serif; fill: #1d4ed8; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1200"/>
+
+  <!-- Header -->
+  <text class="title" x="900" y="64" text-anchor="middle">Telfresh Use Case Diagram</text>
+  <text class="subtitle" x="900" y="94" text-anchor="middle">Actors, business capabilities, notifications, recommendations, and admin flows</text>
+
+  <!-- Legend -->
+  <g filter="url(#shadow)">
+    <rect class="legendBox" x="1220" y="118" width="500" height="118"/>
+    <text class="section" x="1248" y="148">Legend</text>
+    <rect x="1248" y="164" width="18" height="18" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+    <text class="tiny" x="1278" y="178">Authentication</text>
+    <rect x="1392" y="164" width="18" height="18" rx="4" fill="#dcfce7" stroke="#10b981"/>
+    <text class="tiny" x="1422" y="178">Customer engagement</text>
+    <rect x="1248" y="192" width="18" height="18" rx="4" fill="#ede9fe" stroke="#7c3aed"/>
+    <text class="tiny" x="1278" y="206">Business management</text>
+    <rect x="1392" y="192" width="18" height="18" rx="4" fill="#ffe4e6" stroke="#e11d48"/>
+    <text class="tiny" x="1422" y="206">Admin</text>
+  </g>
+
+  <!-- Actors -->
+  <g transform="translate(110,190)" filter="url(#shadow)">
+    <text class="actorText" x="0" y="-20">Guest</text>
+    <circle cx="54" cy="34" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+    <line class="actorStroke" x1="54" y1="52" x2="54" y2="116"/>
+    <line class="actorStroke" x1="24" y1="72" x2="84" y2="72"/>
+    <line class="actorStroke" x1="54" y1="116" x2="30" y2="158"/>
+    <line class="actorStroke" x1="54" y1="116" x2="78" y2="158"/>
+    <text class="tiny" x="-2" y="190" text-anchor="middle">Browse / Search</text>
+  </g>
+
+  <g transform="translate(110,520)" filter="url(#shadow)">
+    <text class="actorText" x="0" y="-20">User / Customer</text>
+    <circle cx="54" cy="34" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+    <line class="actorStroke" x1="54" y1="52" x2="54" y2="116"/>
+    <line class="actorStroke" x1="24" y1="72" x2="84" y2="72"/>
+    <line class="actorStroke" x1="54" y1="116" x2="30" y2="158"/>
+    <line class="actorStroke" x1="54" y1="116" x2="78" y2="158"/>
+    <text class="tiny" x="54" y="190" text-anchor="middle">Bookings / Favorites / Reviews</text>
+  </g>
+
+  <g transform="translate(1570,200)" filter="url(#shadow)">
+    <text class="actorText" x="0" y="-20">Businessman</text>
+    <circle cx="54" cy="34" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+    <line class="actorStroke" x1="54" y1="52" x2="54" y2="116"/>
+    <line class="actorStroke" x1="24" y1="72" x2="84" y2="72"/>
+    <line class="actorStroke" x1="54" y1="116" x2="30" y2="158"/>
+    <line class="actorStroke" x1="54" y1="116" x2="78" y2="158"/>
+    <text class="tiny" x="54" y="190" text-anchor="middle">Business / Service owner</text>
+  </g>
+
+  <g transform="translate(1570,505)" filter="url(#shadow)">
+    <text class="actorText" x="0" y="-20">Admin</text>
+    <circle cx="54" cy="34" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+    <line class="actorStroke" x1="54" y1="52" x2="54" y2="116"/>
+    <line class="actorStroke" x1="24" y1="72" x2="84" y2="72"/>
+    <line class="actorStroke" x1="54" y1="116" x2="30" y2="158"/>
+    <line class="actorStroke" x1="54" y1="116" x2="78" y2="158"/>
+    <text class="tiny" x="54" y="190" text-anchor="middle">Moderation / Analytics</text>
+  </g>
+
+  <g transform="translate(1570,815)" filter="url(#shadow)">
+    <text class="actorText" x="0" y="-20">System</text>
+    <circle cx="54" cy="34" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+    <line class="actorStroke" x1="54" y1="52" x2="54" y2="116"/>
+    <line class="actorStroke" x1="24" y1="72" x2="84" y2="72"/>
+    <line class="actorStroke" x1="54" y1="116" x2="30" y2="158"/>
+    <line class="actorStroke" x1="54" y1="116" x2="78" y2="158"/>
+    <text class="tiny" x="54" y="190" text-anchor="middle">Recommendation engine</text>
+  </g>
+
+  <!-- System boundary -->
+  <g filter="url(#shadow)">
+    <rect class="systemBox" x="320" y="150" width="1160" height="900"/>
+    <text class="sysBoundaryTitle" x="900" y="186" text-anchor="middle">Telfresh Smart Service Platform</text>
+  </g>
+
+  <!-- Groups -->
+  <g filter="url(#shadow)">
+    <rect class="groupAuth" x="360" y="210" width="500" height="150"/>
+    <rect class="groupDiscovery" x="890" y="210" width="550" height="150"/>
+    <rect class="groupEngagement" x="360" y="385" width="500" height="190"/>
+    <rect class="groupBooking" x="890" y="385" width="550" height="190"/>
+    <rect class="groupBusiness" x="360" y="605" width="500" height="250"/>
+    <rect class="groupAdmin" x="890" y="605" width="550" height="250"/>
+    <rect class="groupSystem" x="530" y="885" width="770" height="120"/>
+  </g>
+
+  <!-- Group titles -->
+  <text class="section" x="380" y="240">Authentication</text>
+  <text class="section" x="910" y="240">Discovery</text>
+  <text class="section" x="380" y="415">Customer Engagement</text>
+  <text class="section" x="910" y="415">Booking</text>
+  <text class="section" x="380" y="635">Business Management</text>
+  <text class="section" x="910" y="635">Admin</text>
+  <text class="section" x="550" y="915">Automation / Recommendation Engine</text>
+
+  <!-- Use cases: Authentication -->
+  <g>
+    <ellipse class="usecaseBlue" cx="470" cy="282" rx="120" ry="26"/>
+    <text class="label" x="470" y="287" text-anchor="middle">Sign up</text>
+
+    <ellipse class="usecaseBlue" cx="670" cy="282" rx="95" ry="26"/>
+    <text class="label" x="670" y="287" text-anchor="middle">Login</text>
+
+    <ellipse class="usecaseBlue" cx="560" cy="330" rx="105" ry="26"/>
+    <text class="label" x="560" y="335" text-anchor="middle">Logout</text>
+
+    <ellipse class="usecaseBlue" cx="760" cy="330" rx="112" ry="26"/>
+    <text class="label" x="760" y="335" text-anchor="middle">Verify role</text>
+  </g>
+
+  <!-- Use cases: Discovery -->
+  <g>
+    <ellipse class="usecaseTeal" cx="1005" cy="282" rx="120" ry="26"/>
+    <text class="label" x="1005" y="287" text-anchor="middle">Browse services</text>
+
+    <ellipse class="usecaseTeal" cx="1235" cy="282" rx="120" ry="26"/>
+    <text class="label" x="1235" y="287" text-anchor="middle">Browse businesses</text>
+
+    <ellipse class="usecaseTeal" cx="1005" cy="330" rx="120" ry="26"/>
+    <text class="label" x="1005" y="335" text-anchor="middle">Search services</text>
+
+    <ellipse class="usecaseTeal" cx="1235" cy="330" rx="120" ry="26"/>
+    <text class="label" x="1235" y="335" text-anchor="middle">View service detail</text>
+
+    <ellipse class="usecaseTeal" cx="1120" cy="370" rx="120" ry="26"/>
+    <text class="label" x="1120" y="375" text-anchor="middle">View business detail</text>
+
+    <ellipse class="usecaseTeal" cx="1350" cy="370" rx="120" ry="26"/>
+    <text class="label" x="1350" y="375" text-anchor="middle">View recommendations</text>
+  </g>
+
+  <!-- Use cases: Engagement -->
+  <g>
+    <ellipse class="usecaseGreen" cx="470" cy="455" rx="120" ry="26"/>
+    <text class="label" x="470" y="460" text-anchor="middle">Add to favorites</text>
+
+    <ellipse class="usecaseGreen" cx="670" cy="455" rx="120" ry="26"/>
+    <text class="label" x="670" y="460" text-anchor="middle">Remove favorite</text>
+
+    <ellipse class="usecaseGreen" cx="470" cy="505" rx="120" ry="26"/>
+    <text class="label" x="470" y="510" text-anchor="middle">Follow business</text>
+
+    <ellipse class="usecaseGreen" cx="670" cy="505" rx="120" ry="26"/>
+    <text class="label" x="670" y="510" text-anchor="middle">Unfollow business</text>
+
+    <ellipse class="usecaseGreen" cx="470" cy="555" rx="120" ry="26"/>
+    <text class="label" x="470" y="560" text-anchor="middle">Write review</text>
+
+    <ellipse class="usecaseGreen" cx="670" cy="555" rx="120" ry="26"/>
+    <text class="label" x="670" y="560" text-anchor="middle">Track activity</text>
+
+    <ellipse class="usecaseGreen" cx="560" cy="600" rx="118" ry="26"/>
+    <text class="label" x="560" y="605" text-anchor="middle">View notifications</text>
+  </g>
+
+  <!-- Use cases: Booking -->
+  <g>
+    <ellipse class="usecaseAmber" cx="1005" cy="455" rx="120" ry="26"/>
+    <text class="label" x="1005" y="460" text-anchor="middle">Create booking</text>
+
+    <ellipse class="usecaseAmber" cx="1235" cy="455" rx="120" ry="26"/>
+    <text class="label" x="1235" y="460" text-anchor="middle">Cancel booking</text>
+
+    <ellipse class="usecaseAmber" cx="1005" cy="505" rx="120" ry="26"/>
+    <text class="label" x="1005" y="510" text-anchor="middle">View bookings</text>
+
+    <ellipse class="usecaseAmber" cx="1235" cy="505" rx="120" ry="26"/>
+    <text class="label" x="1235" y="510" text-anchor="middle">Select service</text>
+
+    <ellipse class="usecaseAmber" cx="1120" cy="555" rx="120" ry="26"/>
+    <text class="label" x="1120" y="560" text-anchor="middle">Select date/time</text>
+
+    <ellipse class="usecaseAmber" cx="1350" cy="555" rx="120" ry="26"/>
+    <text class="label" x="1350" y="560" text-anchor="middle">Enter details</text>
+  </g>
+
+  <!-- Use cases: Business -->
+  <g>
+    <ellipse class="usecasePurple" cx="470" cy="690" rx="120" ry="26"/>
+    <text class="label" x="470" y="695" text-anchor="middle">Create business</text>
+
+    <ellipse class="usecasePurple" cx="670" cy="690" rx="120" ry="26"/>
+    <text class="label" x="670" y="695" text-anchor="middle">View own businesses</text>
+
+    <ellipse class="usecasePurple" cx="470" cy="740" rx="120" ry="26"/>
+    <text class="label" x="470" y="745" text-anchor="middle">Manage services</text>
+
+    <ellipse class="usecasePurple" cx="670" cy="740" rx="120" ry="26"/>
+    <text class="label" x="670" y="745" text-anchor="middle">Manage team members</text>
+
+    <ellipse class="usecasePurple" cx="470" cy="790" rx="120" ry="26"/>
+    <text class="label" x="470" y="795" text-anchor="middle">Manage work shifts</text>
+
+    <ellipse class="usecasePurple" cx="670" cy="790" rx="120" ry="26"/>
+    <text class="label" x="670" y="795" text-anchor="middle">Create promotions</text>
+
+    <ellipse class="usecasePurple" cx="470" cy="840" rx="120" ry="26"/>
+    <text class="label" x="470" y="845" text-anchor="middle">View segments</text>
+
+    <ellipse class="usecasePurple" cx="670" cy="840" rx="120" ry="26"/>
+    <text class="label" x="670" y="845" text-anchor="middle">Notification inbox</text>
+  </g>
+
+  <!-- Use cases: Admin -->
+  <g>
+    <ellipse class="usecaseRose" cx="1005" cy="690" rx="120" ry="26"/>
+    <text class="label" x="1005" y="695" text-anchor="middle">View dashboard stats</text>
+
+    <ellipse class="usecaseRose" cx="1235" cy="690" rx="120" ry="26"/>
+    <text class="label" x="1235" y="695" text-anchor="middle">Manage users</text>
+
+    <ellipse class="usecaseRose" cx="1005" cy="740" rx="120" ry="26"/>
+    <text class="label" x="1005" y="745" text-anchor="middle">Change user role</text>
+
+    <ellipse class="usecaseRose" cx="1235" cy="740" rx="120" ry="26"/>
+    <text class="label" x="1235" y="745" text-anchor="middle">Approve service</text>
+
+    <ellipse class="usecaseRose" cx="1005" cy="790" rx="120" ry="26"/>
+    <text class="label" x="1005" y="795" text-anchor="middle">Reject service</text>
+
+    <ellipse class="usecaseRose" cx="1235" cy="790" rx="120" ry="26"/>
+    <text class="label" x="1235" y="795" text-anchor="middle">Review admin requests</text>
+
+    <ellipse class="usecaseRose" cx="1120" cy="840" rx="120" ry="26"/>
+    <text class="label" x="1120" y="845" text-anchor="middle">View analytics</text>
+  </g>
+
+  <!-- Use cases: System -->
+  <g>
+    <ellipse class="usecaseSystem" cx="650" cy="945" rx="140" ry="26"/>
+    <text class="label" x="650" y="950" text-anchor="middle">Generate recommendations</text>
+
+    <ellipse class="usecaseSystem" cx="900" cy="945" rx="125" ry="26"/>
+    <text class="label" x="900" y="950" text-anchor="middle">Log user activity</text>
+
+    <ellipse class="usecaseSystem" cx="1145" cy="945" rx="165" ry="26"/>
+    <text class="label" x="1145" y="950" text-anchor="middle">Send notifications</text>
+  </g>
+
+  <!-- Association lines: Guest -->
+  <path class="line" d="M164,280 L300,280 L360,282"/>
+  <path class="line" d="M164,280 L300,350 L360,330"/>
+  <path class="line" d="M164,280 L300,240 L360,282"/>
+  <path class="line" d="M164,280 L310,330 L360,330"/>
+  <path class="line" d="M164,280 L315,380 L360,370"/>
+  <path class="line" d="M164,280 L270,215 L360,282"/>
+
+  <!-- Association lines: User -->
+  <path class="line" d="M164,610 L300,470 L360,455"/>
+  <path class="line" d="M164,610 L310,520 L360,505"/>
+  <path class="line" d="M164,610 L300,570 L360,555"/>
+  <path class="line" d="M164,610 L335,610 L360,600"/>
+  <path class="line" d="M164,610 L310,450 L360,455"/>
+  <path class="line" d="M164,610 L300,505 L360,505"/>
+  <path class="line" d="M164,610 L300,550 L360,555"/>
+
+  <!-- Association lines: Businessman -->
+  <path class="linePurple" d="M1624,280 L1460,690 L840,690"/>
+  <path class="linePurple" d="M1624,280 L1460,735 L840,740"/>
+  <path class="linePurple" d="M1624,280 L1460,790 L840,790"/>
+  <path class="linePurple" d="M1624,280 L1460,840 L840,840"/>
+  <path class="linePurple" d="M1624,280 L1460,740 L840,740"/>
+  <path class="linePurple" d="M1624,280 L1460,690 L840,690"/>
+  <path class="linePurple" d="M1624,280 L1460,845 L840,845"/>
+
+  <!-- Association lines: Admin -->
+  <path class="line" d="M1624,585 L1460,690 L1360,690"/>
+  <path class="line" d="M1624,585 L1460,740 L1360,740"/>
+  <path class="line" d="M1624,585 L1460,790 L1360,790"/>
+  <path class="line" d="M1624,585 L1460,840 L1360,840"/>
+  <path class="line" d="M1624,585 L1460,690 L1360,690"/>
+
+  <!-- Association lines: System -->
+  <path class="lineGreen" d="M1624,895 L1320,945 L790,945"/>
+  <path class="lineGreen" d="M1624,895 L1320,945 L1025,945"/>
+  <path class="lineGreen" d="M1624,895 L1320,945 L1290,945"/>
+
+  <!-- Cross links / include relations -->
+  <path class="linePurple" d="M620,282 L620,255 L670,255"/>
+  <path class="linePurple" d="M760,282 L760,255 L670,255"/>
+  <path class="linePurple" d="M1120,505 L1120,475 L1235,475"/>
+  <path class="linePurple" d="M1120,505 L1120,535 L1120,555"/>
+  <path class="linePurple" d="M670,790 L670,905 L650,905"/>
+  <path class="linePurple" d="M1235,740 L1235,905 L900,905"/>
+
+  <!-- Note boxes -->
+  <g filter="url(#shadow)">
+    <rect x="360" y="1018" width="1100" height="118" rx="22" fill="#ffffff" stroke="#cbd5e1"/>
+    <text class="section" x="386" y="1050">Diagram notes</text>
+    <text class="tiny" x="386" y="1080">• Use this as the base UML use case image for draw.io, thesis, or presentation.</text>
+    <text class="tiny" x="386" y="1102">• If you want, the next diagrams can be generated in the same image style: class diagram, ERD, sequence, state, activity.</text>
+  </g>
+</svg>

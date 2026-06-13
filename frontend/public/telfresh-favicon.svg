@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="16" y="16" width="96" height="96" rx="24" fill="#07131F"/>
+  <rect x="16" y="16" width="96" height="96" rx="24" fill="none" stroke="#3EB489" stroke-width="6"/>
+  <!-- Left page -->
+  <path d="M46 42c10-8 24-8 34-2v52c-10-6-24-6-34 2V42z" fill="#0B2238"/>
+  <!-- Right page -->
+  <path d="M82 42c-10-8-24-8-34-2v52c10-6 24-6 34 2V42z" fill="#0E4E3A"/>
+  <!-- Spine / fold -->
+  <path d="M64 40v60" stroke="#3EB489" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Page cut lines -->
+  <path d="M50 48c8-2 17-2 25 0" stroke="#3EB489" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M78 48c-8-2-17-2-25 0" stroke="#3EB489" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Smart dot -->
+  <circle cx="98" cy="86" r="10" fill="#3EB489" opacity="0.85"/>
+  <circle cx="98" cy="86" r="16" fill="none" stroke="#3EB489" stroke-width="4" opacity="0.25"/>
+</svg>

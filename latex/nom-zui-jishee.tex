@@ -1,0 +1,63 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\geometry{margin=1in}
+
+\title{LaTeX Citation and Bibliography Example}
+\author{Telfresh Sample}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+This is a simple example of how to use citations in \LaTeX.
+For instance, Knuth explains the importance of literate programming in \cite{knuth1984},
+and Lamport's book remains one of the most common references for \LaTeX{} users \cite{lamport1994}.
+
+\section{Example Usage}
+
+You can cite books, articles, websites, or any other source in the text.
+For example, a modern research workflow often combines documentation, tooling, and reproducible writing \cite{mittelbach2004}.
+
+\subsection{Inline citation examples}
+
+Here are a few ways citations can appear:
+\begin{itemize}[itemsep=4pt]
+    \item A single citation: \cite{knuth1984}
+    \item Multiple citations: \cite{knuth1984,lamport1994}
+    \item A citation at the end of a sentence \cite{mittelbach2004}.
+\end{itemize}
+
+\section{Conclusion}
+
+This document is ready to compile with pdf\LaTeX.
+If you want a separate \texttt{.bib} file later, this example can be split into Bib\TeX{} format easily.
+
+\begin{thebibliography}{9}
+
+\bibitem{knuth1984}
+Donald E. Knuth.
+\textit{Literate Programming}.
+The Computer Journal, 27(2):97--111, 1984.
+
+\bibitem{lamport1994}
+Leslie Lamport.
+\textit{\LaTeX: A Document Preparation System}.
+Addison-Wesley, 2nd edition, 1994.
+
+\bibitem{mittelbach2004}
+Frank Mittelbach, Michel Goossens, Johannes Braams, David Carlisle, and Chris Rowley.
+\textit{The \LaTeX{} Companion}.
+Addison-Wesley, 2nd edition, 2004.
+
+\end{thebibliography}
+
+\end{document}
